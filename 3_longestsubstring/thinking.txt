@@ -1,0 +1,32 @@
+Input: s = "abcabcbb"
+
+Solution is: "abc", "bca", "cab", 
+
+approach1: 
+loop over string
+    if check char already in HashMap.get()
+    1. count items in HashMap.size and store in variable maxLength
+    2. what is the position of the occurance
+    3. remove all chars from this position where occurance is
+        itarete over HahMap until position and remove items.
+    end if
+    position = HashMap.size
+    add char to HashMap (char : position)
+
+
+approach2:
+two pointers left, right = 0
+HashMap with <Character, Integer> char and position map
+for loop over string, move right pointer right++
+    get character with charAt(right)
+    check if already in the map AND 
+    check if position of found char position is >= left pointer
+    if yes 
+      move left pointer 1 after the prev occurance
+
+    put new char into hashmap with position
+    calc maxLength = right - left +1 or keep the old value with Math.max()  
+
+
+        
+    
