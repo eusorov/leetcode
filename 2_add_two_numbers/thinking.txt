@@ -1,0 +1,21 @@
+approach:
+
+add directly: because numbers are reverse we can start immideately:
+first number list A + first number List B
+if > 10 store in var: overflow and add it only to next number
+repeat.
+
+if List A or B no more values: add 0 + overflow
+
+pseudo code:
+
+do while List A has next or List B has next
+   int numberListA = ListA.next
+   int numberListB = ListB.next
+
+   int result = numberListA + numberListB + overflow
+   int overflow = result > 10 ? 1 : 0
+   int remainer = result % 10 
+     
+   LinkedListResult.next = remainer
+

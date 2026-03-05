@@ -1,0 +1,16 @@
+{
+  "name": "add2sum",
+  "version": "1.0.0",
+  "main": "index.js",
+  "run": "node index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start:ts": "ts-node index.ts"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@types/node": "^25.3.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
