@@ -1,0 +1,19 @@
+
+two arrays are sorted
+
+two pointers i for first array, j for second array.
+
+loop over both arrays
+k=0 for new mergedArr
+for i=0, j=0; i<arr1.length && j<arr2.length
+
+if (arr1[i] < arr2[j])
+  move arr1[i] to new mergedArr[k]
+  i++;
+else 
+  move arr2[j] to new mergedArr[k]
+  j++;
+k++
+
+now if elements still in arr1 (i<arr1.length) move them too
+now if elements still in arr2 (j<arr2.length) move them too
